@@ -1,11 +1,17 @@
 package com.yuv.linkPulse.entity;
 
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
 
 import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "url_mapping")
+@Getter
+@Setter
+@NoArgsConstructor
 public class UrlMapping {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
